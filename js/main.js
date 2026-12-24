@@ -309,7 +309,7 @@ $(".form").addEventListener("submit", (e) => {
 
 // ---------- cookie notice ----------
 (() => {
-  const c = $(".cookie"), KEY = BIZ.key + "-cookies";
+  const c = $(".cookie"), KEY = BIZ.key + "-cookies-2";
   let saved = null; try { saved = localStorage.getItem(KEY); } catch (e) {}
   if (saved) return;
   document.body.classList.add("cookie-open");
